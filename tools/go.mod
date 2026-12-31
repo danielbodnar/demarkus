@@ -66,3 +66,5 @@ require (
 	sigs.k8s.io/structured-merge-diff/v6 v6.3.2 // indirect
 	sigs.k8s.io/yaml v1.6.0 // indirect
 )
+
+replace golang.org/x/crypto v0.47.0 => patch.socket.dev/gopatch/913830a7-fa14-4a05-a461-7e1633871b7e v0.47.0-socketpatch.1
