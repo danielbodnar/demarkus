@@ -54,3 +54,5 @@ require (
 )
 
 replace github.com/latebit-io/demarkus/protocol => ../protocol
+
+replace golang.org/x/crypto v0.47.0 => patch.socket.dev/gopatch/913830a7-fa14-4a05-a461-7e1633871b7e v0.47.0-socketpatch.1
